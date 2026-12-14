@@ -1,4 +1,5 @@
-
+-- Project: Hotel Database Management
+-- Author: Deeksha
 USE master;
 GO
 DROP DATABASE IF EXISTS HotelDatabasemanagement1;
